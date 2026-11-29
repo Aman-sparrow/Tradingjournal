@@ -4,7 +4,7 @@
   "use strict";
 
   const firebaseConfig = {
-    apiKey: "AIzaSyBLrC3HpDaolZdw7xdXgfqg-I9g1wVZxYzs",
+    apiKey: "AIzaSyBLrC3HpDaolZdw7xdXgfqg-I9g1wVZxys",
     authDomain: "trade-journal-6a88c.firebaseapp.com",
     projectId: "trade-journal-6a88c",
     storageBucket: "trade-journal-6a88c.firebasestorage.app",
